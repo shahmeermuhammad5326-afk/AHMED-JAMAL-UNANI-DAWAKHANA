@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#b88a35">
+<title>Ahmed Jamal Unani Dawakhana</title>
+<style>
+:root{--gold:#b88a35;--gold2:#e6c879;--ink:#3d321e;--cream:#fffdf8;--pale:#f8f1df}*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#fff,#f8f1df);color:var(--ink);font-family:Georgia,'Times New Roman',serif;min-height:100vh}.wrap{max-width:760px;margin:auto;padding:22px 16px 40px}.card{background:#fff;border:1px solid #e7d5a9;border-radius:22px;box-shadow:0 12px 35px #6c4c1715;padding:28px 22px;margin:18px 0}.hero{text-align:center;padding:36px 22px;background:linear-gradient(145deg,#fff,#fffaf0);border:2px solid var(--gold2)}.seal{width:76px;height:76px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;color:var(--gold);font-size:30px}.eyebrow{letter-spacing:3px;text-transform:uppercase;font:600 11px Arial,sans-serif;color:#98702a}.brand{font-size:clamp(27px,7vw,42px);line-height:1.1;margin:10px 0;color:#80601f}.sub{font:14px Arial,sans-serif;color:#806b47}.rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:20px 0}label{display:block;font:600 13px Arial,sans-serif;margin:16px 0 7px}input{width:100%;padding:15px;border:1px solid #d9c18a;border-radius:12px;font-size:16px;background:#fffdf8;color:#302818}button,.btn{display:inline-block;border:0;border-radius:12px;padding:14px 19px;background:var(--gold);color:white;font:600 14px Arial,sans-serif;text-decoration:none;cursor:pointer;text-align:center}.primary{width:100%;margin-top:14px}.btn.alt{background:#fff;color:#86621f;border:1px solid var(--gold)}.hidden{display:none}.welcome{text-align:center}.welcome h2{font-size:29px;color:#89651f;margin:5px 0 12px}.section-title{color:#89651f;font-size:23px;margin:0 0 12px}.text{font:15px/1.7 Arial,sans-serif;color:#554a35}.pills{display:flex;flex-wrap:wrap;gap:9px}.pill{border:1px solid #e4d2a7;background:#fffaf0;border-radius:999px;padding:9px 12px;font:13px Arial,sans-serif}.contact{background:#fffaf0;border:1px solid #ead9b5;border-radius:15px;padding:16px;margin-top:12px}.foot{text-align:center;font:12px Arial,sans-serif;color:#8c7956;padding:12px}.actions{display:flex;gap:10px;flex-wrap:wrap}.actions a{flex:1;min-width:130px}.small{font:12px/1.6 Arial,sans-serif;color:#7a6a4c}
+</style>
+</head>
+<body><main class="wrap">
+<section id="entry" class="card hero">
+ <div class="seal">✦</div><div class="eyebrow">Traditional Unani Dawakhana</div>
+ <h1 class="brand">Ahmed Jamal<br>Unani Dawakhana</h1><div class="sub">Serving since 1965</div><div class="rule"></div>
+ <p class="text">Welcome! Please enter your name to continue.</p>
+ <form id="nameForm"><label for="visitor">Your name</label><input id="visitor" name="visitor" maxlength="50" placeholder="Enter your name" required><button class="primary" type="submit">Enter the Dawakhana</button></form>
+</section>
+<section id="details" class="hidden">
+ <div class="card hero welcome"><div class="eyebrow">Ahmed Jamal Unani Dawakhana</div><h2 id="greeting">Welcome!</h2><p class="text">Thank you for visiting our digital Dawakhana.</p><div class="rule"></div><div class="sub">Traditional care • Personal consultation • Since 1965</div></div>
+ <div class="card"><h2 class="section-title">About our Dawakhana</h2><p class="text">Ahmed Jamal Unani Dawakhana has been serving the community since 1965. Visit us for a conversation and traditional Unani consultation with Hakim Shoaib.</p><p class="text"><b>Hakim:</b> Hakim Shoaib</p></div>
+ <div class="card"><h2 class="section-title">Health concerns</h2><p class="text">You can contact us to discuss general health concerns such as:</p><div class="pills"><span class="pill">Cough and cold</span><span class="pill">Stomach discomfort</span><span class="pill">Digestion concerns</span><span class="pill">Body aches</span><span class="pill">Joint discomfort</span><span class="pill">Skin care</span><span class="pill">Hair care</span><span class="pill">General wellness</span></div><p class="small">A consultation is needed to understand individual concerns. This website does not provide a diagnosis or guarantee a cure. For urgent or serious symptoms, seek care from a qualified medical professional.</p></div>
+ <div class="card"><h2 class="section-title">Contact us</h2><div class="contact"><p class="text"><b>Phone / WhatsApp</b><br>0321 4800230</p><div class="actions"><a class="btn" href="tel:+923214800230">Call now</a><a class="btn alt" href="https://wa.me/923214800230" target="_blank" rel="noopener">WhatsApp</a></div></div></div>
+ <div class="card"><h2 class="section-title">Visit our shop</h2><p class="text">Near Hanfia Masjid, small gate, front shop, after Shaun Shahi Chollo.</p><p class="small">If you are unsure of the exact location, please call before visiting.</p></div>
+ <div class="foot">Ahmed Jamal Unani Dawakhana · Hakim Shoaib · Established 1965</div>
+ <div style="text-align:center"><button class="btn alt" id="back">Back to welcome</button></div>
+</section>
+</main>
+<script>
+const form=document.getElementById('nameForm');form.addEventListener('submit',e=>{e.preventDefault();const name=document.getElementById('visitor').value.trim();if(!name)return;document.getElementById('greeting').textContent='Welcome, '+name+'!';document.getElementById('entry').classList.add('hidden');document.getElementById('details').classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'});});document.getElementById('back').addEventListener('click',()=>{document.getElementById('details').classList.add('hidden');document.getElementById('entry').classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'});});
+</script></body></html>
